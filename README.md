@@ -1,0 +1,41 @@
+# EU Cyber Resilience Act (CRA) SBOM & ENISA 24h Dossier Auditor (`flyinghippo/eu-cra-sbom-enisa-mcp`)
+
+Zero-Playwright **Apify Pay-Per-Event (PPE)** Actor & **Model Context Protocol (MCP)** server (`mcpReady: true`) for EU Regulation (EU) 2024/2847 compliance: audits CycloneDX/SPDX SBOM fields (`purl`, version, supplier, hashes) for Dec 2027 Annex I readiness and computes exact **Article 14 ENISA SRP 24h / 72h / 14d** reporting deadlines (mandatory since September 11, 2026).
+
+## Quick Install in Claude Code / Claude Desktop / Cursor (`mcp.json`)
+
+```json
+{
+  "mcpServers": {
+    "eu-cra-sbom-enisa-mcp": {
+      "command": "npx",
+      "args": ["-y", "mcp-remote", "https://mcp.apify.com/?actors=flyinghippo/eu-cra-sbom-enisa-mcp"]
+    }
+  }
+}
+```
+
+Or run locally via stdio without cloud dependencies:
+
+```bash
+node src/main.mjs --mcp-stdio
+```
+
+## Pay-Per-Event Pricing & MCP Tools
+
+| Tool / PPE Event | Price (USD) | EU CRA Compliance Check |
+|---|---|---|
+| `actor-start` | `$0.0005` | Actor startup / MCP initialization |
+| `sbom-cra-audit` | `$0.005` | Validates CycloneDX >= 1.4 or SPDX >= 2.2 JSON for PURLs, component versions, integrity hashes, and manufacturer/supplier fields |
+| `enisa-24h-dossier` | `$0.006` | Generates Art. 14 24h early warning, 72h notification, and 14d/1m final report timestamps plus Annex III/IV product classification |
+
+## Offline Compliance Kits & Notice
+
+- Offline EU & Security Kits: https://tryouraitools.com/kit/
+- Auxiliary formatting & deadline readiness helper only; does not replace EU Notified Body conformity assessment or legal counsel.
+
+## Local Verification
+
+```bash
+npm test
+```

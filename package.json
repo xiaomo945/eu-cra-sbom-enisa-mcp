@@ -1,0 +1,31 @@
+{
+  "name": "eu-cra-sbom-enisa-mcp",
+  "version": "1.0.0",
+  "description": "Zero-Playwright Apify Pay-Per-Event & MCP Server for EU Cyber Resilience Act (Regulation 2024/2847) CycloneDX/SPDX SBOM gap audits and Art. 14 ENISA 24h/72h/14d reporting timelines.",
+  "type": "module",
+  "license": "MIT",
+  "homepage": "https://tryouraitools.com/kit/",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/xiaomo945/eu-cra-sbom-enisa-mcp.git"
+  },
+  "scripts": {
+    "test": "node --test tests/test_actor.mjs",
+    "start": "node src/main.mjs",
+    "start:mcp-stdio": "node src/main.mjs --mcp-stdio"
+  },
+  "optionalDependencies": {
+    "apify": "^3.2.6"
+  },
+  "keywords": [
+    "eu cra",
+    "cyber resilience act",
+    "sbom audit",
+    "enisa reporting",
+    "cyclonedx spdx",
+    "compliance mcp server"
+  ],
+  "engines": {
+    "node": ">=18.0.0"
+  }
+}

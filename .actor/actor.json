@@ -1,0 +1,30 @@
+{
+  "actorSpecification": 1,
+  "name": "eu-cra-sbom-enisa-mcp",
+  "title": "EU Cyber Resilience Act (CRA) SBOM & ENISA 24h Dossier Auditor (MCP Server)",
+  "description": "Zero-Playwright Pay-Per-Event & MCP-ready EU CRA (Regulation 2024/2847) compliance auditor: checks CycloneDX/SPDX SBOM component PURL/hash/supplier gaps for Dec 2027 Annex I and generates Art. 14 24h/72h/14d ENISA SRP reporting timelines (live Sep 2026).",
+  "version": "1.0",
+  "dockerfile": "../Dockerfile",
+  "input": "./input_schema.json",
+  "output": "./output_schema.json",
+  "payPerEvent": "./pay_per_event.json",
+  "mcpReady": true,
+  "defaultRunOptions": {
+    "memoryMbytes": 512,
+    "timeoutSecs": 180
+  },
+  "storages": {
+    "dataset": {
+      "actorSpecification": 1,
+      "title": "EU CRA SBOM & ENISA Compliance Results",
+      "views": {
+        "overview": {
+          "title": "Overview",
+          "transformation": {
+            "fields": ["mode", "verdict", "sbomFormat", "componentsChecked", "craReadinessScore", "enisaDeadlines", "findings"]
+          }
+        }
+      }
+    }
+  }
+}

@@ -1,0 +1,42 @@
+{
+  "title": "EU CRA SBOM & ENISA Dossier Input",
+  "type": "object",
+  "schemaVersion": 1,
+  "properties": {
+    "mode": {
+      "title": "Audit Mode",
+      "type": "string",
+      "editor": "select",
+      "description": "Select SBOM CRA audit, ENISA 24h/72h/14d deadline dossier, or batch_all.",
+      "enum": ["sbom-cra-audit", "enisa-24h-dossier", "batch_all"],
+      "default": "batch_all"
+    },
+    "sbomJson": {
+      "title": "CycloneDX / SPDX SBOM or package.json String",
+      "type": "string",
+      "editor": "textarea",
+      "description": "Paste CycloneDX 1.4+, SPDX JSON, or package.json dependencies (zero proprietary source code uploaded).",
+      "prefill": "{\"bomFormat\":\"CycloneDX\",\"specVersion\":\"1.5\",\"metadata\":{\"timestamp\":\"2026-12-17T00:00:00Z\"},\"components\":[{\"name\":\"express\",\"version\":\"4.21.0\",\"purl\":\"pkg:npm/express@4.21.0\"}]}"
+    },
+    "incidentPayload": {
+      "title": "Art. 14 Vulnerability / Incident Metadata (Optional)",
+      "type": "object",
+      "editor": "json",
+      "description": "Object with productClass, discoveredAtIso, activelyExploited, cveId, and factual summary.",
+      "default": {
+        "productClass": "default",
+        "discoveredAtIso": "2026-12-17T09:00:00Z",
+        "activelyExploited": true,
+        "cveId": "CVE-2026-0001",
+        "summary": "Deserialization flaw mitigated in v2.1.4 patch."
+      }
+    },
+    "craReferenceDate": {
+      "title": "Reference ISO Date (Optional)",
+      "type": "string",
+      "editor": "textfield",
+      "description": "Optional YYYY-MM-DD reference date for CRA Art. 14 & Dec 2027 deadline checks.",
+      "default": "2026-12-17"
+    }
+  }
+}

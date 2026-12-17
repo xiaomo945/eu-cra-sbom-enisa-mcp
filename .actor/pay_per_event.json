@@ -1,0 +1,21 @@
+{
+  "pricingModel": "PAY_PER_EVENT",
+  "currency": "USD",
+  "events": {
+    "actor-start": {
+      "eventTitle": "Actor run or MCP session startup",
+      "eventDescription": "Charged once per Actor execution or MCP server initialization.",
+      "eventPriceUsd": 0.0005
+    },
+    "sbom-cra-audit": {
+      "eventTitle": "EU CRA CycloneDX/SPDX SBOM Gap Audit",
+      "eventDescription": "Audits SBOM metadata, PURLs, component versions, SHA hashes, and supplier fields against Regulation (EU) 2024/2847 Annex I.",
+      "eventPriceUsd": 0.005
+    },
+    "enisa-24h-dossier": {
+      "eventTitle": "ENISA SRP 24h / 72h / 14d Art. 14 Dossier Generator",
+      "eventDescription": "Computes exact CRA Article 14 24h early warning, 72h notification, and 14d/1m final report timestamps plus Annex III class mapping.",
+      "eventPriceUsd": 0.006
+    }
+  }
+}
