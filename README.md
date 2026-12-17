@@ -1,5 +1,9 @@
 # EU Cyber Resilience Act (CRA) SBOM & ENISA 24h Dossier Auditor (`flyinghippo/eu-cra-sbom-enisa-mcp`)
 
+[![Glama MCP Server](https://glama.ai/mcp/servers/xiaomo945/eu-cra-sbom-enisa-mcp/badges/score.svg)](https://glama.ai/mcp/servers/xiaomo945/eu-cra-sbom-enisa-mcp)
+
+> 🔍 **Glama MCP Listing & Inspector**: Browse tool schemas, inspect quality checks, or test live via [Glama MCP Inspector](https://glama.ai/mcp/inspector) on [https://glama.ai/mcp/servers/xiaomo945/eu-cra-sbom-enisa-mcp](https://glama.ai/mcp/servers/xiaomo945/eu-cra-sbom-enisa-mcp).
+
 Zero-Playwright **Apify Pay-Per-Event (PPE)** Actor & **Model Context Protocol (MCP)** server (`mcpReady: true`) for EU Regulation (EU) 2024/2847 compliance: audits CycloneDX/SPDX SBOM fields (`purl`, version, supplier, hashes) for Dec 2027 Annex I readiness and computes exact **Article 14 ENISA SRP 24h / 72h / 14d** reporting deadlines (mandatory since September 11, 2026).
 
 - ⚡ **Audit EU CRA SBOM & ENISA 24h Timelines in 60s (Free Browser Sandbox)**: [EU CRA SBOM & ENISA Kit (`tryouraitools.com`)](https://tryouraitools.com/tools/eu-cra-sbom-enisa-kit/) · [Compliance Hub (`/kit/`)](https://tryouraitools.com/kit/)
