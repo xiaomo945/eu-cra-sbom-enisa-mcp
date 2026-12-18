@@ -1,5 +1,7 @@
 # EU Cyber Resilience Act (CRA) SBOM & ENISA 24h Dossier Auditor (`flyinghippo/eu-cra-sbom-enisa-mcp`)
 
+[![Indexed on TensorBlock MCP Index](https://mcp-index.tensorblock.co/v1/servers/github-xiaomo945-eu-cra-sbom-enisa-mcp-0d1b2c86/badge.svg)](https://www.tensorblock.co/mcp/servers/github-xiaomo945-eu-cra-sbom-enisa-mcp-0d1b2c86)
+
 [![Glama MCP Server](https://glama.ai/mcp/servers/xiaomo945/eu-cra-sbom-enisa-mcp/badges/score.svg)](https://glama.ai/mcp/servers/xiaomo945/eu-cra-sbom-enisa-mcp)
 
 > 🔍 **Glama MCP Listing & Inspector**: Browse tool schemas, inspect quality checks, or test live via [Glama MCP Inspector](https://glama.ai/mcp/inspector) on [https://glama.ai/mcp/servers/xiaomo945/eu-cra-sbom-enisa-mcp](https://glama.ai/mcp/servers/xiaomo945/eu-cra-sbom-enisa-mcp).
